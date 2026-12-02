@@ -1,0 +1,339 @@
+{
+  "schema_version": 1,
+  "provenance": "Fictional profiles authored for evaluation. Not real people.",
+  "candidates": [
+    {
+      "candidate_id": "cand-001",
+      "name": "Priya Nair",
+      "headline": "Data scientist with five years of applied modelling experience",
+      "skills": [
+        "Python",
+        "Machine Learning",
+        "Statistics",
+        "SQL",
+        "Pandas",
+        "TensorFlow"
+      ],
+      "education": [
+        "M.Tech, Data Science, Indian Institute of Technology Delhi"
+      ],
+      "experience": "5 years",
+      "projects": [
+        "Built a customer-churn model that improved retention targeting for a subscription business.",
+        "Created a demand-forecasting pipeline used by regional operations teams."
+      ],
+      "certifications": [
+        "TensorFlow Developer Certificate"
+      ]
+    },
+    {
+      "candidate_id": "cand-002",
+      "name": "Arjun Mehta",
+      "headline": "Business data analyst focused on reporting and dashboards",
+      "skills": [
+        "SQL",
+        "Excel",
+        "Tableau",
+        "Power BI",
+        "Statistics",
+        "Python"
+      ],
+      "education": [
+        "B.Sc, Statistics, University of Delhi"
+      ],
+      "experience": "3 years",
+      "projects": [
+        "Rebuilt a sales dashboard used by 40 regional managers.",
+        "Automated a weekly finance report that previously took two days."
+      ],
+      "certifications": [
+        "Tableau Desktop Specialist"
+      ]
+    },
+    {
+      "candidate_id": "cand-003",
+      "name": "Sofia Alvarez",
+      "headline": "Frontend engineer with design-system experience",
+      "skills": [
+        "JavaScript",
+        "React",
+        "HTML",
+        "CSS",
+        "TypeScript",
+        "Git"
+      ],
+      "education": [
+        "B.Tech, Computer Science, Universidad Politecnica de Madrid"
+      ],
+      "experience": "4 years",
+      "projects": [
+        "Maintained a shared React design system used by four product teams.",
+        "Improved checkout page accessibility and reduced layout regressions."
+      ],
+      "certifications": [
+        "Meta Front-End Developer Professional Certificate"
+      ]
+    },
+    {
+      "candidate_id": "cand-004",
+      "name": "Daniel Okafor",
+      "headline": "Backend engineer building Python APIs and services",
+      "skills": [
+        "Python",
+        "FastAPI",
+        "PostgreSQL",
+        "Docker",
+        "AWS",
+        "Redis"
+      ],
+      "education": [
+        "B.E, Software Engineering, University of Lagos"
+      ],
+      "experience": "5 years",
+      "projects": [
+        "Designed a payments API that processed several million requests per month.",
+        "Introduced Redis caching that cut average response time in half."
+      ],
+      "certifications": [
+        "AWS Certified Developer - Associate"
+      ]
+    },
+    {
+      "candidate_id": "cand-005",
+      "name": "Mei Lin",
+      "headline": "DevOps engineer running cloud infrastructure and delivery pipelines",
+      "skills": [
+        "Docker",
+        "Kubernetes",
+        "AWS",
+        "Linux",
+        "Terraform",
+        "CI/CD"
+      ],
+      "education": [
+        "B.Tech, Information Technology, National University of Singapore"
+      ],
+      "experience": "6 years",
+      "projects": [
+        "Migrated a multi-region service to Kubernetes with zero planned downtime.",
+        "Built Terraform modules used by six engineering teams."
+      ],
+      "certifications": [
+        "Certified Kubernetes Administrator (CKA)",
+        "AWS Certified Solutions Architect - Associate"
+      ]
+    },
+    {
+      "candidate_id": "cand-006",
+      "name": "Ravi Kumar",
+      "headline": "Java developer maintaining transactional backend services",
+      "skills": [
+        "Java",
+        "Spring Boot",
+        "MySQL",
+        "Hibernate",
+        "Git",
+        "Docker"
+      ],
+      "education": [
+        "B.Tech, Computer Science, Anna University"
+      ],
+      "experience": "4 years",
+      "projects": [
+        "Maintained an order-management service handling high-volume transactions.",
+        "Containerised a legacy Java service for a staged cloud migration."
+      ],
+      "certifications": [
+        "Oracle Certified Professional: Java SE"
+      ]
+    },
+    {
+      "candidate_id": "cand-007",
+      "name": "Elena Petrova",
+      "headline": "Digital marketing manager focused on acquisition and lifecycle campaigns",
+      "skills": [
+        "SEO",
+        "Google Analytics",
+        "Content Marketing",
+        "Social Media",
+        "HubSpot",
+        "Email Marketing"
+      ],
+      "education": [
+        "MBA, Marketing, Sofia University"
+      ],
+      "experience": "5 years",
+      "projects": [
+        "Ran a lifecycle email programme that increased repeat purchases.",
+        "Led a content refresh that improved organic traffic for a B2B service."
+      ],
+      "certifications": [
+        "HubSpot Inbound Marketing Certification"
+      ]
+    },
+    {
+      "candidate_id": "cand-008",
+      "name": "Tom Becker",
+      "headline": "Mechanical design engineer with product-development experience",
+      "skills": [
+        "SolidWorks",
+        "AutoCAD",
+        "GD&T",
+        "Mechanical Design",
+        "ANSYS",
+        "MATLAB"
+      ],
+      "education": [
+        "B.E, Mechanical Engineering, Technical University of Munich"
+      ],
+      "experience": "4 years",
+      "projects": [
+        "Designed a gearbox housing and supported the first production run.",
+        "Used finite-element analysis to reduce bracket weight without losing strength."
+      ],
+      "certifications": [
+        "Certified SolidWorks Professional (CSWP)"
+      ]
+    },
+    {
+      "candidate_id": "cand-009",
+      "name": "Aisha Khan",
+      "headline": "Early-career analyst with strong reporting fundamentals",
+      "skills": [
+        "SQL",
+        "Excel",
+        "Python",
+        "Statistics",
+        "Tableau"
+      ],
+      "education": [
+        "B.Com, University of Karachi"
+      ],
+      "experience": "1 year",
+      "projects": [
+        "Built a cohort-analysis workbook for a small e-commerce client.",
+        "Cleaned and visualised survey data for a non-profit programme review."
+      ],
+      "certifications": [
+        "Google Data Analytics Professional Certificate"
+      ]
+    },
+    {
+      "candidate_id": "cand-010",
+      "name": "Lucas Silva",
+      "headline": "Web developer with agency and freelance project experience",
+      "skills": [
+        "JavaScript",
+        "HTML",
+        "CSS",
+        "React",
+        "Node.js",
+        "MongoDB"
+      ],
+      "education": [
+        "Diploma, Web Development, SENAI Sao Paulo"
+      ],
+      "experience": "2 years",
+      "projects": [
+        "Built a booking application for a local tourism business.",
+        "Maintained several small business websites and booking forms."
+      ],
+      "certifications": [
+        "freeCodeCamp Front End Development Libraries"
+      ]
+    },
+    {
+      "candidate_id": "cand-011",
+      "name": "Grace Chen",
+      "headline": "Research scientist with a statistics and machine-learning background",
+      "skills": [
+        "Python",
+        "Statistics",
+        "Machine Learning",
+        "R",
+        "MATLAB"
+      ],
+      "education": [
+        "PhD, Computational Biology, University of British Columbia"
+      ],
+      "experience": "7 years",
+      "projects": [
+        "Published research using statistical models on large biological datasets.",
+        "Built reproducible analysis code for a multi-year research programme."
+      ],
+      "certifications": []
+    },
+    {
+      "candidate_id": "cand-012",
+      "name": "Omar Hassan",
+      "headline": "IT support engineer moving toward cloud operations",
+      "skills": [
+        "Linux",
+        "AWS",
+        "Docker",
+        "Networking",
+        "Windows Server",
+        "Python"
+      ],
+      "education": [
+        "B.Sc, Information Systems, Cairo University"
+      ],
+      "experience": "3 years",
+      "projects": [
+        "Supported an on-premise-to-cloud migration for a mid-sized office.",
+        "Wrote scripts to automate routine server checks and user provisioning."
+      ],
+      "certifications": [
+        "AWS Certified Cloud Practitioner"
+      ]
+    },
+    {
+      "candidate_id": "cand-013",
+      "name": "Noah Williams",
+      "headline": "Bootcamp graduate looking for a first frontend role",
+      "skills": [
+        "JavaScript",
+        "React",
+        "HTML",
+        "CSS",
+        "Git"
+      ],
+      "education": [
+        "Diploma, Full-Stack Web Development, Northside Coding Bootcamp"
+      ],
+      "experience": "0 years",
+      "projects": [
+        "Built a capstone task-management app with React and a public API.",
+        "Completed a responsive portfolio site and several small UI challenges."
+      ],
+      "certifications": [
+        "freeCodeCamp Responsive Web Design"
+      ]
+    },
+    {
+      "candidate_id": "cand-014",
+      "name": "Fatima Noor",
+      "headline": "Senior marketing leader with ten years of campaign experience",
+      "skills": [
+        "SEO",
+        "Google Analytics",
+        "Content Marketing",
+        "Social Media",
+        "HubSpot",
+        "Email Marketing",
+        "Leadership"
+      ],
+      "education": [
+        "MBA, Marketing, Lahore University of Management Sciences"
+      ],
+      "experience": "10 years",
+      "projects": [
+        "Led a marketing team across acquisition, content and lifecycle channels.",
+        "Owned annual campaign planning and reporting for a regional business."
+      ],
+      "certifications": [
+        "Google Analytics Individual Qualification"
+      ]
+    }
+  ]
+}

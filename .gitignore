@@ -1,0 +1,15 @@
+.env
+myvenv/
+venv/
+__pycache__/
+*.pyc
+node_modules/
+frontend/dist/
+uploads/*
+!uploads/.gitkeep
+dataset/*
+!dataset/.gitkeep
+!dataset/matching_eval/
+!dataset/matching_eval/**
+*.db
+myvenv/

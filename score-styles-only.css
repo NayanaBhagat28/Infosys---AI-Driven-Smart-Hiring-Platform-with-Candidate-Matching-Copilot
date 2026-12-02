@@ -1,0 +1,93 @@
+/* ===== Hiring score breakdown (Matching page) ===== */
+.score-parts {
+  margin: 18px 0;
+  padding: 18px 20px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-lg);
+  background: var(--surface-2);
+}
+
+.score-parts-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 4px 12px;
+  margin-bottom: 14px;
+  font-size: 12px;
+  color: var(--muted);
+}
+
+.score-part {
+  padding: 8px 0;
+}
+
+.score-part-top {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 6px;
+  font-size: 13px;
+  color: var(--text);
+}
+
+.score-part-top small {
+  margin-left: 4px;
+  font-size: 11px;
+  color: var(--dim);
+}
+
+.score-part-top b {
+  color: var(--ink);
+}
+
+.score-part-top em {
+  margin-left: 6px;
+  font-style: normal;
+  font-weight: 600;
+  color: var(--brand-600);
+}
+
+.score-part-track {
+  height: 8px;
+  overflow: hidden;
+  border-radius: 999px;
+  background: var(--line);
+}
+
+.score-part-track i {
+  display: block;
+  height: 100%;
+  border-radius: inherit;
+  background: linear-gradient(90deg, var(--brand-500), var(--ai-500));
+}
+
+.score-parts-total {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  margin-top: 8px;
+  padding-top: 12px;
+  border-top: 1px solid var(--line);
+  font-size: 13px;
+  color: var(--muted);
+}
+
+.score-parts-total b {
+  font-size: 20px;
+  color: var(--ink);
+}
+
+
+/* ===== Matching page: keep the engine label inside the shortlist card ===== */
+.studio-rail-head {
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 10px;
+}
+
+.studio-engine {
+  max-width: 100%;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}

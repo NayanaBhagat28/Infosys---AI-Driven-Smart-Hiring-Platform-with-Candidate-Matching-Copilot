@@ -1,0 +1,125 @@
+{
+  "schema_version": 1,
+  "provenance": "Fictional job descriptions authored for evaluation. Not live vacancies.",
+  "jobs": [
+    {
+      "job_id": "job-001",
+      "title": "Senior Data Scientist",
+      "description": "Build and deploy predictive models, own experimentation, and communicate findings to product and operations teams.",
+      "required_skills": [
+        "Python",
+        "Machine Learning",
+        "Statistics",
+        "SQL"
+      ],
+      "preferred_skills": [
+        "TensorFlow",
+        "Pandas"
+      ],
+      "experience_years": 3,
+      "education": "Bachelor"
+    },
+    {
+      "job_id": "job-002",
+      "title": "Business Data Analyst",
+      "description": "Turn business questions into dashboards and analyses for operations and finance stakeholders.",
+      "required_skills": [
+        "SQL",
+        "Excel",
+        "Tableau",
+        "Statistics"
+      ],
+      "preferred_skills": [
+        "Power BI",
+        "Python"
+      ],
+      "experience_years": 2,
+      "education": "Bachelor"
+    },
+    {
+      "job_id": "job-003",
+      "title": "Frontend Engineer",
+      "description": "Build accessible, responsive web interfaces and collaborate with designers and backend engineers.",
+      "required_skills": [
+        "JavaScript",
+        "React",
+        "HTML",
+        "CSS"
+      ],
+      "preferred_skills": [
+        "TypeScript",
+        "Git"
+      ],
+      "experience_years": 2,
+      "education": "Bachelor"
+    },
+    {
+      "job_id": "job-004",
+      "title": "Backend Engineer",
+      "description": "Design and operate APIs and services, with attention to reliability, data modelling and deployment.",
+      "required_skills": [
+        "Python",
+        "FastAPI",
+        "PostgreSQL",
+        "Docker"
+      ],
+      "preferred_skills": [
+        "AWS",
+        "Redis"
+      ],
+      "experience_years": 3,
+      "education": "Bachelor"
+    },
+    {
+      "job_id": "job-005",
+      "title": "DevOps Engineer",
+      "description": "Automate delivery, run cloud infrastructure and improve service reliability.",
+      "required_skills": [
+        "Docker",
+        "Kubernetes",
+        "AWS",
+        "Linux"
+      ],
+      "preferred_skills": [
+        "Terraform",
+        "CI/CD"
+      ],
+      "experience_years": 3,
+      "education": "Bachelor"
+    },
+    {
+      "job_id": "job-006",
+      "title": "Digital Marketing Manager",
+      "description": "Own acquisition and lifecycle campaigns, content and reporting for a regional business.",
+      "required_skills": [
+        "SEO",
+        "Google Analytics",
+        "Content Marketing",
+        "Social Media"
+      ],
+      "preferred_skills": [
+        "HubSpot",
+        "Email Marketing"
+      ],
+      "experience_years": 4,
+      "education": "Bachelor"
+    },
+    {
+      "job_id": "job-007",
+      "title": "Mechanical Design Engineer",
+      "description": "Design mechanical components, produce drawings and support manufacturing.",
+      "required_skills": [
+        "SolidWorks",
+        "AutoCAD",
+        "GD&T",
+        "Mechanical Design"
+      ],
+      "preferred_skills": [
+        "ANSYS",
+        "MATLAB"
+      ],
+      "experience_years": 3,
+      "education": "Bachelor"
+    }
+  ]
+}

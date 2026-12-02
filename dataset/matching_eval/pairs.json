@@ -1,0 +1,176 @@
+{
+  "schema_version": 1,
+  "dataset_version": "2026-11-29-pending-30",
+  "label_status": "pending",
+  "minimum_labelled_pairs": 30,
+  "required_classes": [
+    "fit",
+    "not_fit"
+  ],
+  "label_policy": {
+    "allowed_labels": [
+      "fit",
+      "not_fit"
+    ],
+    "required_label_source": "human",
+    "forbidden_label_sources": [
+      "synthetic",
+      "role_equality",
+      "skill_overlap_rule",
+      "engine_score"
+    ],
+    "instructions": "A person must read the candidate and job and decide whether they are a reasonable fit. Do not derive labels from role equality, skill overlap or the matching engine."
+  },
+  "pairs": [
+    {
+      "pair_id": "pair-001",
+      "candidate_id": "cand-001",
+      "job_id": "job-001"
+    },
+    {
+      "pair_id": "pair-002",
+      "candidate_id": "cand-002",
+      "job_id": "job-002"
+    },
+    {
+      "pair_id": "pair-003",
+      "candidate_id": "cand-003",
+      "job_id": "job-003"
+    },
+    {
+      "pair_id": "pair-004",
+      "candidate_id": "cand-004",
+      "job_id": "job-004"
+    },
+    {
+      "pair_id": "pair-005",
+      "candidate_id": "cand-005",
+      "job_id": "job-005"
+    },
+    {
+      "pair_id": "pair-006",
+      "candidate_id": "cand-006",
+      "job_id": "job-004"
+    },
+    {
+      "pair_id": "pair-007",
+      "candidate_id": "cand-007",
+      "job_id": "job-006"
+    },
+    {
+      "pair_id": "pair-008",
+      "candidate_id": "cand-008",
+      "job_id": "job-007"
+    },
+    {
+      "pair_id": "pair-009",
+      "candidate_id": "cand-009",
+      "job_id": "job-002"
+    },
+    {
+      "pair_id": "pair-010",
+      "candidate_id": "cand-010",
+      "job_id": "job-003"
+    },
+    {
+      "pair_id": "pair-011",
+      "candidate_id": "cand-011",
+      "job_id": "job-001"
+    },
+    {
+      "pair_id": "pair-012",
+      "candidate_id": "cand-012",
+      "job_id": "job-005"
+    },
+    {
+      "pair_id": "pair-013",
+      "candidate_id": "cand-013",
+      "job_id": "job-003"
+    },
+    {
+      "pair_id": "pair-014",
+      "candidate_id": "cand-014",
+      "job_id": "job-006"
+    },
+    {
+      "pair_id": "pair-015",
+      "candidate_id": "cand-001",
+      "job_id": "job-002"
+    },
+    {
+      "pair_id": "pair-016",
+      "candidate_id": "cand-002",
+      "job_id": "job-001"
+    },
+    {
+      "pair_id": "pair-017",
+      "candidate_id": "cand-003",
+      "job_id": "job-004"
+    },
+    {
+      "pair_id": "pair-018",
+      "candidate_id": "cand-004",
+      "job_id": "job-003"
+    },
+    {
+      "pair_id": "pair-019",
+      "candidate_id": "cand-005",
+      "job_id": "job-004"
+    },
+    {
+      "pair_id": "pair-020",
+      "candidate_id": "cand-007",
+      "job_id": "job-002"
+    },
+    {
+      "pair_id": "pair-021",
+      "candidate_id": "cand-008",
+      "job_id": "job-001"
+    },
+    {
+      "pair_id": "pair-022",
+      "candidate_id": "cand-006",
+      "job_id": "job-003"
+    },
+    {
+      "pair_id": "pair-023",
+      "candidate_id": "cand-009",
+      "job_id": "job-006"
+    },
+    {
+      "pair_id": "pair-024",
+      "candidate_id": "cand-010",
+      "job_id": "job-004"
+    },
+    {
+      "pair_id": "pair-025",
+      "candidate_id": "cand-011",
+      "job_id": "job-002"
+    },
+    {
+      "pair_id": "pair-026",
+      "candidate_id": "cand-012",
+      "job_id": "job-004"
+    },
+    {
+      "pair_id": "pair-027",
+      "candidate_id": "cand-013",
+      "job_id": "job-005"
+    },
+    {
+      "pair_id": "pair-028",
+      "candidate_id": "cand-014",
+      "job_id": "job-002"
+    },
+    {
+      "pair_id": "pair-029",
+      "candidate_id": "cand-006",
+      "job_id": "job-007"
+    },
+    {
+      "pair_id": "pair-030",
+      "candidate_id": "cand-009",
+      "job_id": "job-001"
+    }
+  ]
+}

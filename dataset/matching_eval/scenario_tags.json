@@ -1,0 +1,97 @@
+{
+  "schema_version": 1,
+  "purpose": "Evaluator-only scenario coverage. Do not use this file while assigning human labels.",
+  "pairs": {
+    "pair-001": [
+      "direct_domain_overlap"
+    ],
+    "pair-002": [
+      "direct_domain_overlap"
+    ],
+    "pair-003": [
+      "direct_domain_overlap"
+    ],
+    "pair-004": [
+      "direct_domain_overlap"
+    ],
+    "pair-005": [
+      "direct_domain_overlap"
+    ],
+    "pair-006": [
+      "adjacent_role_overlap",
+      "missing_required_skills"
+    ],
+    "pair-007": [
+      "direct_domain_overlap"
+    ],
+    "pair-008": [
+      "direct_domain_overlap"
+    ],
+    "pair-009": [
+      "experience_gap"
+    ],
+    "pair-010": [
+      "education_gap"
+    ],
+    "pair-011": [
+      "missing_required_skills"
+    ],
+    "pair-012": [
+      "missing_required_skills"
+    ],
+    "pair-013": [
+      "early_career"
+    ],
+    "pair-014": [
+      "seniority_mismatch"
+    ],
+    "pair-015": [
+      "overlapping_skills"
+    ],
+    "pair-016": [
+      "overlapping_skills"
+    ],
+    "pair-017": [
+      "cross_role"
+    ],
+    "pair-018": [
+      "cross_role"
+    ],
+    "pair-019": [
+      "cross_role"
+    ],
+    "pair-020": [
+      "cross_domain"
+    ],
+    "pair-021": [
+      "cross_domain"
+    ],
+    "pair-022": [
+      "cross_role"
+    ],
+    "pair-023": [
+      "cross_domain"
+    ],
+    "pair-024": [
+      "missing_required_skills"
+    ],
+    "pair-025": [
+      "missing_required_skills"
+    ],
+    "pair-026": [
+      "missing_required_skills"
+    ],
+    "pair-027": [
+      "missing_required_skills"
+    ],
+    "pair-028": [
+      "cross_domain"
+    ],
+    "pair-029": [
+      "cross_domain"
+    ],
+    "pair-030": [
+      "missing_required_skills"
+    ]
+  }
+}

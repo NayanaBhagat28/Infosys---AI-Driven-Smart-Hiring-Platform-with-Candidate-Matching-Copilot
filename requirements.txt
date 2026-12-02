@@ -1,0 +1,14 @@
+fastapi
+uvicorn
+python-multipart
+pdfplumber
+python-docx
+sqlalchemy>=2.0
+psycopg[binary]
+PyJWT
+python-dotenv
+spacy
+rapidfuzz
+scikit-learn
+numpy
+sentence-transformers
